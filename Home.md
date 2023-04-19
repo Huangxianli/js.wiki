@@ -6,5 +6,10 @@
 #### Number.MIN_VALUE Number.MAC_VALUE  
 #### Infinity -Infinity  
 #### isFinity(12312) // 取值范围是否在最大值最小值之间  
-#### NaN 不是数值  
-
+## NaN 不是数值  
+0相除会返回NaN  
+（非0 非NaN）/0 + — Infinity  
+涉及NaN的操作都是返回NaN  
+### isNaN() 判断是不是不是NaN 
+尝试转化为数字 
+首先valueOf()，再确认是否可以转化为数值。如果不能，再调用toString() 方法，并测试其返回值
